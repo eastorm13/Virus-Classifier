@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data - do not commit the image set
+ALL/
+archive.zip
+*.zip
+
+# Model weights and outputs
+*.pt
+*.pth
+figures/
+
+# OS
+.DS_Store
